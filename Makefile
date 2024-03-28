@@ -6,8 +6,9 @@
 ##
 
 SRC	=	src/main.c	\
+		src/numbers.c	\
 
-NAME = a.out
+NAME = crocus
 
 LIB_SRC	= 	lib/my/my_count_char_in_str.c	\
 			lib/my/my_isneg.c	\
@@ -25,7 +26,7 @@ LIB_SRC	= 	lib/my/my_count_char_in_str.c	\
 			lib/my/my_strdup.c	\
 			lib/my/my_strlen.c	\
 			lib/my/my_strncmp.c	\
-			lib/my/my_strncpy.c	\
+			lib/my/my_strncpy.c
 
 
 
