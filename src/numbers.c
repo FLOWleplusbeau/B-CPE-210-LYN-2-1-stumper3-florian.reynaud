@@ -41,7 +41,7 @@ int print_one(char c, int nb_line)
             printf("  %c%c ", c, c);
             break;
         case 4:
-            printf(" %c%c%c%c", c, c, c, c);
+            printf(" %c%c%c%c", c, c, c, c, c);
         default:
             return 84;
     }
@@ -59,40 +59,39 @@ int print_two(char c, int nb_line)
             break;
         case 2:
 	    printf("   %c ", c);
-	    break
+	    break;
         case 3:
             printf(" %c   ", c);
             break;
         case 4:
-            printf(" %c%c%c%c", c, c, c, c);
+            printf("%c%c%c%c%c", c, c, c, c, c);
         default:
             return 84;
     }
     return 0;
 }
 
-int print_threw(char c, int nb_line)
+int print_three(char c, int nb_line)
 {
     switch (nb_line) {
         case 0:
+        case 4:
             printf("%c%c%c%c ", c, c, c, c);
             break;
         case 1:
+        case 3:
             printf("    %c", c);
             break;
         case 2:
 	    printf(" %c%c%c ", c, c, c);
 	    break;
-        case 3:
-        case 4:
-            printf(" %c%c%c%c", c, c, c, c);
         default:
             return 84;
     }
     return 0;
 }
 
-int print_fow(char c, int nb_line)
+int print_four(char c, int nb_line)
 {
     switch (nb_line) {
         case 0:
@@ -103,8 +102,9 @@ int print_fow(char c, int nb_line)
             break;
         case 2:
 	    printf("%c  %c ", c, c);
+            break;
         case 3:
-            printf(" %c%c%c%c ", c, c, c, c);
+            printf("%c%c%c%c%c", c, c, c, c, c);
             break;
         case 4:
             printf("   %c ", c);

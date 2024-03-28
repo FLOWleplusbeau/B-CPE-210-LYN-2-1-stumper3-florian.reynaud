@@ -75,7 +75,7 @@ int print_seven(char c, int nb_line)
     }
     return 0;
 }
-int print_fiv(char c, int nb_line)
+int print_eigth(char c, int nb_line)
 {
     switch (nb_line) {
 	case 0:
@@ -91,12 +91,12 @@ int print_fiv(char c, int nb_line)
     }
     return 0;
 }
-int print_f(char c, int nb_line)
+int print_nine(char c, int nb_line)
 {
     switch (nb_line) {
 	case 0:
         case 4:
-            printf("%c%c%c%c%c", c, c, c, c, c);
+            printf(" %c%c%c ", c, c, c, c, c);
             break;
         case 1:
             printf("%c   %c", c, c);

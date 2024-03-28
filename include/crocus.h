@@ -13,5 +13,13 @@
 
 int print_zero(char c, int nb_line);
 int print_one(char c, int nb_line);
+int print_two(char c, int nb_line);
+int print_three(char c, int nb_line);
+int print_four(char c, int nb_line);
+int print_five(char c, int nb_line);
+int print_six(char c, int nb_line);
+int print_seven(char c, int nb_line);
+int print_eigth(char c, int nb_line);
+int print_nine(char c, int nb_line);
 
 #endif /* !CROCUS_H_ */

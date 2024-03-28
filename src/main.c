@@ -17,6 +17,22 @@ int print_number(char n, int nb_line)
             return print_zero('0', nb_line);
         case '1':
             return print_one('0', nb_line);
+        case '2':
+            return print_two('0', nb_line);
+        case '3':
+            return print_three('0', nb_line);
+        case '4':
+            return print_four('0', nb_line);
+        case '5':
+            return print_five('0', nb_line);
+        case '6':
+            return print_six('0', nb_line);
+        case '7':
+            return print_seven('0', nb_line);
+        case '8':
+            return print_eigth('0', nb_line);
+        case '9':
+            return print_nine('0', nb_line);
         default:
             return 0;
     }

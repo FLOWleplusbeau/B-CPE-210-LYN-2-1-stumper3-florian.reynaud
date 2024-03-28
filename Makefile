@@ -7,6 +7,7 @@
 
 SRC	=	src/main.c	\
 		src/numbers.c	\
+		src/numbers_2.c
 
 NAME = crocus
 
