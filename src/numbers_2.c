@@ -19,8 +19,8 @@ int print_five(char c, int nb_line)
             printf("%c    ", c);
             break;
         case 2:
-	    printf("%c%c%c%c ", c, c, c, c);
-	    break;
+            printf("%c%c%c%c ", c, c, c, c);
+            break;
         case 3:
             printf("    %c", c);
             break;
@@ -31,6 +31,7 @@ int print_five(char c, int nb_line)
     }
     return 0;
 }
+
 int print_six(char c, int nb_line)
 {
     switch (nb_line) {
@@ -41,8 +42,8 @@ int print_six(char c, int nb_line)
             printf("%c    ", c);
             break;
         case 2:
-	    printf("%c%c%c%c ", c, c, c, c);
-	    break;
+            printf("%c%c%c%c ", c, c, c, c);
+            break;
         case 3:
             printf("%c   %c", c, c);
             break;
@@ -53,6 +54,7 @@ int print_six(char c, int nb_line)
     }
     return 0;
 }
+
 int print_seven(char c, int nb_line)
 {
     switch (nb_line) {
@@ -63,8 +65,8 @@ int print_seven(char c, int nb_line)
             printf("    %c", c);
             break;
         case 2:
-	    printf("   %c ", c);
-	    break;
+            printf("   %c ", c);
+            break;
         case 3:
             printf("  %c  ", c);
             break;
@@ -75,15 +77,16 @@ int print_seven(char c, int nb_line)
     }
     return 0;
 }
+
 int print_eigth(char c, int nb_line)
 {
     switch (nb_line) {
-	case 0:
-	case 2:
+        case 0:
+        case 2:
         case 4:
             printf(" %c%c%c ", c, c, c);
             break;
-	case 1:
+        case 1:
         case 3:
             printf("%c   %c", c, c);
         default:
@@ -91,10 +94,11 @@ int print_eigth(char c, int nb_line)
     }
     return 0;
 }
+
 int print_nine(char c, int nb_line)
 {
     switch (nb_line) {
-	case 0:
+        case 0:
         case 4:
             printf(" %c%c%c ", c, c, c, c, c);
             break;
@@ -102,8 +106,8 @@ int print_nine(char c, int nb_line)
             printf("%c   %c", c, c);
             break;
         case 2:
-	    printf(" %c%c%c%c", c, c, c, c);
-	    break;
+            printf(" %c%c%c%c", c, c, c, c);
+            break;
         case 3:
             printf("    %c", c);
         default:

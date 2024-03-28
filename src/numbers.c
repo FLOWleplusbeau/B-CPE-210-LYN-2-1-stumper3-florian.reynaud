@@ -58,8 +58,8 @@ int print_two(char c, int nb_line)
             printf("%c   %c", c, c);
             break;
         case 2:
-	    printf("   %c ", c);
-	    break;
+            printf("   %c ", c);
+            break;
         case 3:
             printf(" %c   ", c);
             break;
@@ -83,8 +83,8 @@ int print_three(char c, int nb_line)
             printf("    %c", c);
             break;
         case 2:
-	    printf(" %c%c%c ", c, c, c);
-	    break;
+            printf(" %c%c%c ", c, c, c);
+            break;
         default:
             return 84;
     }
@@ -101,7 +101,7 @@ int print_four(char c, int nb_line)
             printf(" %c %c ", c, c);
             break;
         case 2:
-	    printf("%c  %c ", c, c);
+            printf("%c  %c ", c, c);
             break;
         case 3:
             printf("%c%c%c%c%c", c, c, c, c, c);
@@ -113,4 +113,3 @@ int print_four(char c, int nb_line)
     }
     return 0;
 }
-
