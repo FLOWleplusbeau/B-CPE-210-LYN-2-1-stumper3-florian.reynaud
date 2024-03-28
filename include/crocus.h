@@ -11,6 +11,10 @@
     #define MAX_FILE_SIZE 24000
     #define DEFAULT_NB_LINES 10
 
+int print_number(char n, int nb_line);
+int print_number_pattern(char n, int nb_line, char *patterns,
+    int len_pattern);
+
 int print_zero(char c, int nb_line);
 int print_one(char c, int nb_line);
 int print_two(char c, int nb_line);
